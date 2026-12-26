@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyBuddy - Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>StudyBuddy</h1>
+            <p>Stay focused. Get things done.</p>
+        </header>
+
+        <section class="timer-card">
+            <h2>Focus Timer</h2>
+
+            <div class="timer-settings">
+    <input type="number" id="customTime"
+           min="1" max="1440" value="25"
+           placeholder="Minutes">
+
+    <button id="setTimeBtn">Set Time</button>
+</div>
+            <div id="timer">25:00</div>
+
+            <div class="timer-buttons">
+                <button id="startBtn">Start</button>
+                <button id="pauseBtn">Pause</button>
+                <button id="resetBtn">Reset</button>
+            </div>
+        </section>
+
+        <section class="task-card">
+            <h2>My Tasks</h2>
+
+            <div class="task-input">
+                <input type="text" id="taskInput"
+                    placeholder="Enter your task">
+                <button id="addBtn">Add</button>
+            </div>
+
+            <ul id="taskList"></ul>
+        </section>
+
+        <section class="stats">
+            <div>
+                <h3 id="completedCount">0</h3>
+                <p>Completed Tasks</p>
+            </div>
+
+            <div>
+                <h3 id="sessionCount">0</h3>
+                <p>Focus Sessions</p>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
